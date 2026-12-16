@@ -2,40 +2,36 @@
 
   **Analista de desarrollo de software** | Pereira, Colombia
 
-  Desarrollo sistemas de gestión para empresas, desde el análisis de los procesos hasta la implementación de la interfaz, el
-  servidor, la base de datos y su puesta en producción.
+  Desarrollo full stack de sistemas para empresas: base de datos, backend, interfaz y despliegue en producción.
 
-  ## Experiencia en proyectos
+  **[Ver mi portafolio](https://sofia072523.github.io)** · [karensofia040421@gmail.com](mailto:karensofia040421@gmail.com)
 
-  **Sistema de inventario y ventas para una tienda de ropa**
-  Desarrollo individual de una aplicación de escritorio que opera sin conexión a internet, con sincronización en la nube y panel
-  web de consulta. Actualmente en uso.
+  ## Proyectos
 
-  **Sistema de gestión empresarial**
-  Desarrollo en equipo de módulos de gastos, presupuestos, horarios y control de marcaciones para una empresa con múltiples
-  sedes.
+  **Punto de venta para una tienda de ropa**
+  Aplicación de escritorio que funciona sin internet, con sincronización en la nube y panel web. Desarrollo individual, en
+  producción.
+  `Electron` `Vue` `NestJS` `PostgreSQL` `SQLite`
 
-  **Despliegue y administración de servidores**
-  Publicación de nuevas versiones en un servidor VPS Linux con Docker, copias de seguridad automáticas de la información y
-  actualización de la base de datos en producción.
+  **ERP web para una empresa con múltiples sedes**
+  Desarrollo en equipo: gastos, presupuestos, horarios, integración de huelleros y actualización en tiempo real.
+  `Nuxt` `NestJS` `Prisma` `PostgreSQL` `RabbitMQ` `Docker`
 
-  *El código fuente de estos proyectos es privado por razones de confidencialidad.*
+  **Agrophia**
+  Tienda virtual para el sector agrícola. Proyecto final del tecnólogo, en equipo, con participación en el frontend.
+  `HTML` `CSS` `JavaScript`
+
+  *El código de los dos primeros proyectos es privado por confidencialidad.*
 
   ## Tecnologías
 
   | Área | Herramientas |
   |---|---|
-  | Interfaz | Vue, Nuxt, TypeScript, Tailwind CSS |
-  | Servidor | NestJS, Prisma, RabbitMQ |
-  | Bases de datos | PostgreSQL, SQLite, MongoDB |
-  | Escritorio | Electron |
-  | Despliegue | VPS Linux, Docker, GitHub Actions |
+  | Frontend | Vue, Nuxt, TypeScript, Tailwind CSS |
+  | Backend y datos | NestJS, Prisma, PostgreSQL, SQLite, MongoDB, RabbitMQ |
+  | DevOps y pruebas | Docker, VPS Linux, GitHub Actions, Jest, Vitest |
 
   ## Formación
 
-  - Tecnología en Análisis y Desarrollo de Software, SENA (2024–2026)
-  - Técnico en Programación de Software, SENA (2022–2023)
-
-  ## Contacto
-
-  karensofia040421@gmail.com
+  - **Tecnología en Análisis y Desarrollo de Software**, SENA (2024–2026)
+  - **Técnico en Programación de Software**, SENA (2021–2023)
